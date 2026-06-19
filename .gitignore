@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+.cache/
+
+# Scraped source pages (not part of the site)
+*.html.bak
+home.html
+overview.html
+client.html
+films.html
+about.html
